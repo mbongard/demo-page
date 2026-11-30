@@ -1,0 +1,42 @@
+# Baut bei jedem Push auf main das Release dieser Website und legt es als Artefakt ab.
+# wp-console holt das Artefakt über die GitHub-API und rollt es aus.
+# GitHub hat keinen Zugang zum Hosting.
+name: Release bauen
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.sha }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      # Composer aus dem offiziellen Abbild, mit PHP 8.4 oder neuer.
+      - name: Pakete installieren
+        run: >
+          docker run --rm --user "$(id -u):$(id -g)" --volume "$PWD":/app --workdir /app
+          --env COMPOSER_HOME=/tmp/composer composer:2
+          install --no-dev --no-interaction --no-progress --prefer-dist --optimize-autoloader
+
+      # Hier kommt der Build des Themes dazu, sobald die Website eines mit Assets hat.
+
+      # Als tar, damit Dateirechte und Links erhalten bleiben.
+      - name: Release packen
+        run: tar --exclude=./.git --exclude=./.github -czf "$RUNNER_TEMP/release.tar.gz" .
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release
+          path: ${{ runner.temp }}/release.tar.gz
+          retention-days: 14
+          if-no-files-found: error
