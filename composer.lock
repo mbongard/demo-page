@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "87a0091e3558dc039d445df02846e2e1",
+    "content-hash": "c683458636951fc0813a562f6b04c30f",
     "packages": [
         {
             "name": "composer/installers",
@@ -1121,15 +1121,15 @@
         },
         {
             "name": "wp-plugin/hello-dolly",
-            "version": "1.6",
+            "version": "1.7.2",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/hello-dolly/",
-                "reference": "tags/1.6"
+                "reference": "tags/1.7.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/hello-dolly.1.6.zip"
+                "url": "https://downloads.wordpress.org/plugin/hello-dolly.1.7.2.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
