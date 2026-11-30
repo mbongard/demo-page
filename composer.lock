@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a321240ad399d04de142f4d00296fc73",
+    "content-hash": "eaad440eacc581b531ee519db8971f96",
     "packages": [
         {
             "name": "composer/installers",
@@ -1089,15 +1089,15 @@
         },
         {
             "name": "wp-plugin/duplicate-post",
-            "version": "4.6",
+            "version": "4.7",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/duplicate-post/",
-                "reference": "tags/4.6"
+                "reference": "tags/4.7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/duplicate-post.4.6.zip"
+                "url": "https://downloads.wordpress.org/plugin/duplicate-post.4.7.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1116,8 +1116,8 @@
                 "issues": "https://wordpress.org/support/plugin/duplicate-post",
                 "source": "https://plugins.svn.wordpress.org/duplicate-post"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-10-06T13:22:12+00:00",
+            "published-time": "2026-10-06T13:22:12+00:00"
         },
         {
             "name": "wp-plugin/hello-dolly",
