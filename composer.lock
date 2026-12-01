@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c683458636951fc0813a562f6b04c30f",
+    "content-hash": "c9c33f660125dfc962fa99fdae541931",
     "packages": [
         {
             "name": "composer/installers",
@@ -1089,15 +1089,15 @@
         },
         {
             "name": "wp-plugin/duplicate-post",
-            "version": "4.7",
+            "version": "4.6",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/duplicate-post/",
-                "reference": "tags/4.7"
+                "reference": "tags/4.6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/duplicate-post.4.7.zip"
+                "url": "https://downloads.wordpress.org/plugin/duplicate-post.4.6.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1116,20 +1116,20 @@
                 "issues": "https://wordpress.org/support/plugin/duplicate-post",
                 "source": "https://plugins.svn.wordpress.org/duplicate-post"
             },
-            "time": "2026-10-06T13:22:12+00:00",
-            "published-time": "2026-10-06T13:22:12+00:00"
+            "time": "2026-09-29T13:03:58+00:00",
+            "published-time": "2026-09-29T13:03:58+00:00"
         },
         {
             "name": "wp-plugin/hello-dolly",
-            "version": "1.7.2",
+            "version": "1.6",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/hello-dolly/",
-                "reference": "tags/1.7.2"
+                "reference": "tags/1.6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/hello-dolly.1.7.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/hello-dolly.1.6.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
