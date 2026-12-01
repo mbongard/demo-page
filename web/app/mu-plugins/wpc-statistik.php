@@ -2,7 +2,7 @@
 /**
  * Plugin Name: wp-console Statistik
  * Description: Bindet die Besucherzählung mit Matomo ein. Die Einstellung setzt wp-console in der Option «wpc_statistik»: ohne Cookies, mit Cookies, oder mit Cookies und Cookie-Banner. Der Shortcode [wpc_statistik_auswahl] gehört in die Datenschutzerklärung: Dort können Besucher die Zählung ablehnen. Dieses Plugin nimmt keine Befehle an.
- * Version: 1.0.0
+ * Version: 1.0.1
  */
 
 /** Die Einstellung, wenn sie vollständig ist. */
@@ -37,6 +37,8 @@ add_action('wp_head', function () {
     ?>
 <script>
 var _paq = window._paq = window._paq || [];
+// Wer die Zählung abgelehnt hat, bekommt auch kein Cookie mehr.
+if (document.cookie.indexOf('mtm_consent_removed=') !== -1) { _paq.push(['disableCookies']); }
 <?php if (! $einstellung['cookies']) { ?>
 _paq.push(['disableCookies']);
 <?php } elseif ($einstellung['banner']) { ?>
